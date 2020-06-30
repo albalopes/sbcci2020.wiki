@@ -1,35 +1,7 @@
-### Hyperparameters of Machine learning models used in our experiments.
+Reconfigurable hardware accelerators (RAs) has become a frequent choice in embedded systems design to meet the demand of current
+embedded application. However answering when the combination of general purpose processors (GPPs) and RAs can provide the expected performance at the additional area and energy cost demands an extensive design space exploration and the number of possibilities for combinations when varying microarchitectural characteristics of both GPPs and RAs can easily reach the millions.
 
-In our work, we employed Weka framework as tool for predictive models. This framework has a collection of machine learning algorithms that can be used accordingly. From this collection, we select different implementations of regression algorithms, among which are linear regression implementation, neural networks, support vector machine,  k-nearest neighbor, naïve-bayes, rule-based algorithm and decision trees.
+Evaluate one of these solutions through hardware synthesis is an extremely costly task. And even the use of high-level simulator
+tools as alternative does not allow to simulate all the solution and still meet the time-to-market.
 
-We setup each model with the following hyperparameters:
-  
-**LinearRegression:** 
-weka.classifiers.functions.LinearRegression -S 0 -R 1.0E-8 -num-decimal-places 4
-
-**RBFNetwork:**
-weka.classifiers.functions.RBFNetwork -B 2 -S 1 -R 1.0E-8 -M -1 -W 0.1
-
-**RBFRegressor:**
-weka.classifiers.functions.RBFRegressor -N 2 -R 0.01 -L 1.0E-6 -C 2 -P 1 -E 1 -S 1
-
-**MultilayerPerceptron:**
-weka.classifiers.functions.MultilayerPerceptron -L 0.3 -M 0.2 -N 500 -V 0 -S 0 -E 20 -H a
-
-**SMOreg:**
-weka.classifiers.functions.SMOreg -C 1.0 -N 0 -I "weka.classifiers.functions.supportVector.RegSMOImproved -T 0.001 -V -P 1.0E-12 -L 0.001 -W 1" -K
-    
-**IBk:**
-weka.classifiers.lazy.IBk -K 1 -W 0 -A "weka.core.neighboursearch.LinearNNSearch -A \"weka.core.EuclideanDistance -R first-last
-
-**LWL:**
-weka.classifiers.lazy.LWL -U 0 -K -1 -A "weka.core.neighboursearch.LinearNNSearch -A \"weka.core.EuclideanDistance -R first-last
-
-**DecisionTable:** 
-weka.classifiers.rules.DecisionTable -X 1 -S "weka.attributeSelection.BestFirst -D 1 -N 5"
-
-**M5P:**
-weka.classifiers.trees.M5P -M 4.0
-
-**RandomTree:**
-weka.classifiers.trees.RandomTree -K 0 -M 1.0 -V 0.001 -S 1
+In this work, one propose the use of predictive models based on machine learning algorithms to enhance the design space exploration process of combining RAs and GPPs. Employing this technique, we were able to achieve a prediction error rate above 2% and reduce the time for exploring the design space up to 104x when comparing with a scenario just using a high-level simulator tool.
