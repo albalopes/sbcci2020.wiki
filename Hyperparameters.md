@@ -1,4 +1,4 @@
-### Hyperparameters of Machine learning models used in our experiments.
+### Hyperparameters of Machine learning models used in our experiments
 
 In our work, we employed [Weka framework](https://waikato.github.io/weka-wiki/downloading_weka/)  as tool to build predictive models.
 This framework has a collection of machine learning algorithms that can be used accordingly. From this collection, we select different implementations of regression algorithms, among which are linear regression implementation, neural networks, support vector machine,  k-nearest neighbor, naïve-bayes, rule-based algorithm and decision trees.
