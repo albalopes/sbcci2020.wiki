@@ -1,4 +1,4 @@
-As benchmarks, we select the following subset of applications from Mibench Suite:
+As benchmarks, we select the following subset of applications from [Mibench Suite](https://ieeexplore.ieee.org/abstract/document/990739/?casa_token=0WDl7ISUOngAAAAA:jtDXn6169N-56x1Mgth6Ew08qeYGaVlXA3j2Mkb9UBgxvqK7pPSQHwY1ybQa5YDR-7dzwiEzUodD):
 
 * **bitcount** count the number of bits in an array of integers intending to test the ability of the processor to manipulate bits; 
 * **cjpeg** implements the lossy compression image format. 
